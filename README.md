@@ -3,7 +3,7 @@
 🚀Hi everyone! I'm Timofey, enthusiast in C++.<br />
 My code is not the best you've ever seen, but hopefully not the worst either.
 
-![alt-text](https://media1.tenor.com/m/ZW_oOFM7v8AAAAAd/shadow-fight2.gif)
+![alt-text](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.giphy.com%2Fmedia%2FLpFCd53NGbSFmZqypH%2Fgiphy.gif&f=1&nofb=1&ipt=d999538f9be9fdf939698311fa811d66ae6b3d752eae5cb44da1132e9b6fb34b)
 
 🔥 What I Do:
 
